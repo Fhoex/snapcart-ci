@@ -1,0 +1,9 @@
+.git
+.gitignore
+.terraform
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.*
+node_modules
+npm-debug.log
+.DS_Store
